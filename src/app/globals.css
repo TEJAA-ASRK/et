@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  --background: #070a12;
+  --foreground: #e2e8f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+button,
+input {
+  color: inherit;
+  font: inherit;
+}
+
+.glass-panel {
+  backdrop-filter: blur(12px);
+  background: rgba(5, 10, 22, 0.72);
+  box-shadow: 0 8px 36px rgba(0, 0, 0, 0.45);
+}
